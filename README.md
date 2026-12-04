@@ -8,5 +8,5 @@ My name is Leonard Mambo Mwilu and this is my journey.
 
 
 
-Each Week's Work will be under one folder per week, let us work the journey together.
+Each Week's Work will be under one folder per week, let us walk the journey together.
 
